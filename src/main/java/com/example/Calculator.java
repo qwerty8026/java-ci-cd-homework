@@ -13,3 +13,4 @@ public class Calculator {
         return number % 2 == 0;
     }
 }
+// сообщение
